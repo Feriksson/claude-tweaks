@@ -1,0 +1,14 @@
+# Build artifacts
+*.zip
+.package-stage/
+
+# Playwright MCP traces (auto-generated when controlling browser)
+.playwright-mcp/
+
+# OS junk
+Thumbs.db
+.DS_Store
+
+# Editor
+.vscode/
+.idea/
